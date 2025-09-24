@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="br-pt">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sorteador</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <img src="./sorteador.png.png">
+    <div class="container">
+        <h1>Sorteador</h1>
+
+
+
+        <div class="input-area">
+            <h2>Sorteio de Nomes</h2>
+            <textarea id="nomes" placeholder="Digite os nomes, um por linha..."></textarea>
+            <button id="sortear-nome-btn">Sortear Nome!</button>
+        </div>
+
+        <div class="input-area">
+            <h2>Sorteio de Números</h2>
+            <div class="numeros-input">
+                <input type="number" id="min-numero"  placeholder="Mínimo">
+                <input type="number" id="max-numero"  placeholder="Máximo">
+            </div>
+            <button id="sortear-numero-btn">Sortear Número!</button>
+        </div>
+
+        <div class="resultado-area">
+            <p id="resultado">O resultado aparecerá aqui.</p>
+        </div>
+
+    </div>
+<script src="script.js"></script>
+</body>
+
+</html>
